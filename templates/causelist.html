@@ -1,0 +1,15 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <title>Cause List Result</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+</head>
+<body class="p-4">
+  <div class="container">
+    <h2>Cause List for {{ date }}</h2>
+    <pre>{{ data | tojson(indent=2) }}</pre>
+    <a class="btn btn-secondary" href="{{ url_for('causelist') }}">Back</a>
+  </div>
+</body>
+</html>
